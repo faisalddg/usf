@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 60" fill="white">
+  <!-- Jysk duck icon -->
+  <path d="M15,10 Q10,10 8,15 Q6,20 8,25 L8,35 Q8,40 12,42 Q15,43 18,40 L20,38 Q22,35 20,32 Q18,30 15,32 Q13,33 13,35 L13,25 Q15,20 20,18 Q25,16 28,20 L30,25 Q32,30 30,35 Q28,40 23,42 Q18,44 13,42 Q8,40 6,35 L6,25 Q4,15 10,10 Q15,5 20,8 L22,10 Z" />
+  <circle cx="17" cy="15" r="2" />
+  
+  <!-- JYSK text -->
+  <text x="45" y="42" font-family="Arial, sans-serif" font-size="32" font-weight="bold" fill="white">JYSK</text>
+</svg>

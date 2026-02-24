@@ -1,0 +1,32 @@
+.product-grid {
+  display: grid;
+  gap: var(--spacing-md);
+  grid-template-columns: 1fr;
+}
+
+.product-grid-empty {
+  text-align: center;
+  padding: var(--spacing-xxl);
+  background-color: var(--color-white);
+  border-radius: 8px;
+}
+
+.product-grid-empty p {
+  font-size: var(--font-size-large);
+  color: var(--color-text-secondary);
+  margin: 0;
+}
+
+/* Tablet: 2 columns */
+@media (min-width: 768px) {
+  .product-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Desktop: 4 columns */
+@media (min-width: 1024px) {
+  .product-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
